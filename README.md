@@ -37,3 +37,11 @@ Explore a Kubernetes cluster as an interactive 3D city.
 ```bash
 brew install kubectl-skyline
 ```
+
+### webtree
+
+Read and drive a browser tab as a folder of plain files.
+
+```bash
+brew install webtree
+```
